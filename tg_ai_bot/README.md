@@ -22,10 +22,10 @@
 
 ## Running 24/7 for free
 The bot must stay running. Easiest: your PC (or an old phone/Raspberry Pi) with the script open.
-Free cloud hosts exist but their limits change often, check before relying on one.
+Free cloud hosts exist, but their limits change often, check before relying on one.
 
 ## Notes
 - Group messages are kept in memory only (last 300 per group) and cleared after each summary or restart.
 - Gemini free tier has rate limits; the bot waits/retries. Free models can state wrong facts, so keep
   AUTO_PUBLISH=false until you trust the output.
-- Keep `.env` private; never share BOT_TOKEN or API keys.
+- Keep .env private; never share BOT_TOKEN or API keys.
